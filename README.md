@@ -1,8 +1,6 @@
-### Full-stack & AI engineer
+### Hey, glad you stopped by.
 
 I work where AI agents meet trust: runtime attestation, secure tool calls and the governance around them. I maintain open source, report vulnerabilities, and publish research on quantum cryptography.
-
-[Portfolio](https://portfolio-rajnisht7s-projects.vercel.app) · [LinkedIn](https://www.linkedin.com/in/rajnisht7) · [X](https://x.com/rajnisht7)
 
 ---
 
