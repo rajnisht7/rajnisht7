@@ -1,4 +1,4 @@
-### `200 OK`
+### Hello 👋
 
 I work where AI agents meet trust: runtime attestation, secure tool calls and the governance around them. I maintain open source, report vulnerabilities, and publish research on quantum cryptography.
 
